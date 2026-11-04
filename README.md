@@ -105,3 +105,40 @@ tarefas de diagnóstico, análise de imagens médicas e predição clínica.
 4. Analisar comparativamente os estudos selecionados, mapeando para cada arquitetura os
 principais tipos de aplicação em saúde, vantagens, limitações e desafios de uso em diagnósticos e predição de desfechos clínicos.
 </p>
+
+<h2 align="center">
+  Metodologia
+</h2>
+
+<p align="center">
+<img width="2442" height="710" alt="image" src="https://github.com/user-attachments/assets/b08ea9bf-0794-43b7-9813-4c513a2dfa0c" />
+</p>
+
+<h2 align="center">
+Resultados e Discussão
+</h2>
+
+
+
+
+<h2 align="center">
+Conclusão
+</h2>
+
+
+
+<h2 align="center">
+Referências
+</h2>
+
+CHEN, Min et al. Disease Prediction by Machine Learning Over Big Data from Healthcare Communities. *IEEE Access*, v. 5, p. 8869–8879, 2017.
+
+LITJENS, Geert et al. A survey on deep learning in medical image analysis. *Medical Image Analysis*, v. 42, p. 60–88, 2017.
+
+MIOTTO, Riccardo et al. Deep Patient: An Unsupervised Representation to Predict the Future of Patients from the Electronic Health Records. *Scientific Reports*, v. 6, art. 26094, 2016.
+
+RAVI, Danushka et al. Deep Learning for Health Informatics. *IEEE Journal of Biomedical and Health Informatics*, v. 21, n. 1, p. 4–21, 2017.
+
+SHICKEL, Benjamin et al. Deep EHR: A Survey of Recent Advances in Deep Learning Techniques for Electronic Health Record (EHR) Analysis. *IEEE Journal of Biomedical and Health Informatics*, v. 22, n. 5, p. 1589–1604, 2018.
+
+TOPOL, Eric. *Deep Medicine: How Artificial Intelligence Can Make Healthcare Human Again*. New York: Basic Books, 2019.
