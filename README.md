@@ -1,0 +1,1 @@
+# Estudo_de_Redes_Neurais_Artificiais_Aplicadas_a_Saude
