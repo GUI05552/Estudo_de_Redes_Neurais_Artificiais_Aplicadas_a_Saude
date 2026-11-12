@@ -110,9 +110,6 @@ principais tipos de aplicação em saúde, vantagens, limitações e desafios de
   Metodologia
 </h2>
 
-<p align="center">
-<img width="2442" height="710" alt="image" src="https://github.com/user-attachments/assets/b08ea9bf-0794-43b7-9813-4c513a2dfa0c" />
-</p>
 
 <h2 align="center">
 Resultados e Discussão
